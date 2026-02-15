@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kigali Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Kigali Marketplace</h1>
+
+<div id="loginSection">
+    <button onclick="login()">Login with Google</button>
+</div>
+
+<div id="roleSection" class="hidden">
+    <h2>Choose Account Type</h2>
+    <button onclick="chooseRole('buyer')">Customer</button>
+    <button onclick="chooseRole('seller')">Seller</button>
+</div>
+
+<div id="sellerSection" class="hidden">
+    <h2>Post Product (Electronics)</h2>
+    <input id="productName" placeholder="Product Name">
+    <input id="productPrice" placeholder="Price">
+    <input id="productLat" placeholder="Latitude">
+    <input id="productLng" placeholder="Longitude">
+    <button onclick="postProduct()">Post Product</button>
+</div>
+
+<div id="buyerSection" class="hidden">
+    <h2>Available Products</h2>
+    <div id="products"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
